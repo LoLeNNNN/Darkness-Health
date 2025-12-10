@@ -1,0 +1,7 @@
+config:
+  enabled: true
+  deathindarkness: false
+  EnabledWorlds:
+    OVERWORLD: true
+    WORLD_NETHER: false
+    WORLD_THE_END: false
